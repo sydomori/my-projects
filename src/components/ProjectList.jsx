@@ -2,8 +2,7 @@ import ProjectCard from "./ProjectCard"
 
 function ProjectList(){
     return (
-        <div>
-            <input type="text" placeholder="search projects..." />
+        <div className="projectList">
             <ProjectCard />
             <ProjectCard />
             <ProjectCard />
