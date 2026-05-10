@@ -1,10 +1,14 @@
 import React from 'react'
 
-function SearchBar() {
+function SearchBar({searchQuery, setSearchQuery}) {
   return (
-    <div>
-      <input type="text" placeholder="Search projects..." />
-    </div>
+    <>
+      <input type="text" 
+      className="search-input"
+      placeholder="Search projects..." 
+      value={searchQuery} 
+      onChange={(e) => setSearchQuery(e.target.value)} />
+    </>
   )
 }
 
