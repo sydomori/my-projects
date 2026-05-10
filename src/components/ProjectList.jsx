@@ -1,13 +1,13 @@
 import ProjectCard from "./ProjectCard"
 import styles from "../styles/ProjectList.module.css"
 
-function ProjectList(){
+function ProjectList({projects}){
     return (
         <div className={styles.projectList}>
             <input className={styles.searchInput} type="text" placeholder="Search projects..." />
-            <ProjectCard />
-            <ProjectCard />
-            <ProjectCard />
+            {projects.map((project) => (
+                <ProjectCard key={project.id} title={project.name} description={project.description} image={project.image} />
+            ))}
         </div>
     )
 }
