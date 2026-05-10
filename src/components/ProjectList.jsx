@@ -7,7 +7,7 @@ function ProjectList({projects}){
         <div className={styles.projectList}>
             <SearchBar />
             {projects.map((project) => (
-                <ProjectCard key={project.id} title={project.name} description={project.description} image={project.image} />
+                <ProjectCard key={project.id} title={project.title} description={project.description} image={project.image} />
             ))}
         </div>
     )
