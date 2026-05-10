@@ -1,18 +1,23 @@
 import React from 'react'
+import styles from '../styles/AddProjectForm.module.css'
 
 function AddProjectForm(){
     return (
-        <section className='form-section'>
+        <section className={styles.formSection}>
             <h2>Add New Project</h2>
 
             <form>
-                <label>Title:</label>
-                <input type="text" />
+                <div className={styles.formGroup}>
+                    <label>Title:</label>
+                    <input type="text" />
+                </div>
 
-                <label>Description:</label>
-                <TextArea />
+                <div className={styles.formGroup}>
+                    <label>Description:</label>
+                    <TextArea />
+                </div>
 
-                <button type="submit">Add</button>
+                <button className={styles.submitButton} type="submit">Add</button>
             </form>
         </section>
     )
@@ -20,7 +25,7 @@ function AddProjectForm(){
 
 function TextArea(){
     return (
-        <textarea className='text-area'></textarea>
+        <textarea className={styles.textArea}></textarea>
     )
 }
 
