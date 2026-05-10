@@ -1,8 +1,8 @@
-import React from 'react'
+import styles from '../styles/header.module.css'
 
 function Header() {
   return (
-    <header className="header">
+    <header className={styles.header}>
       <h1>Personal Project Showcase App</h1>
     </header>
   )
