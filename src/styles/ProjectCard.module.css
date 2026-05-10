@@ -1,6 +1,6 @@
 .projectCard {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     gap: 10px;
     padding: 10px;
     border: 1px solid #ccc;
@@ -8,4 +8,18 @@
     box-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.1);
     background-color: #f9f9f9;
     width: 300px;
+    margin: 10px;
 }
+
+.imagePlaceholder {
+    width: 100px;
+    height: 100px;
+    background-color: #ccc;
+}
+
+.projectInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
