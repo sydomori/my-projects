@@ -8,6 +8,7 @@ import { useState } from 'react'
 
 
 
+
 function App() {
 
   //store what user types in searchbox
@@ -18,11 +19,11 @@ function App() {
    setProjects(prevProjects => [...prevProjects, newProject]) 
   }
   return (
-    <>
+    <div style={{ backgroundColor: '#0D0D0D' }}>
       <Header />
       <AddProjectForm onAddProject={addProject} />
       <ProjectList projects={projects} searchQuery={searchQuery} onSearch={setSearchQuery} />
-    </>
+    </div>
   )
 }
 

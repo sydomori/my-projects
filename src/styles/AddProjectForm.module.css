@@ -2,10 +2,10 @@
     max-width: 600px;
     margin: 0 auto;
     padding: 20px;
-    background-color: #f9f9f9;
+    background-color: #1a1a1a;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    border: 1px solid #ddd;
+    border: 1px solid #2a2a2a;
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -29,28 +29,33 @@
 
 .formGroup label {
     font-weight: bold;
+    color: #d7d5d5;
 }
 
 .formGroup input {
     width: 97%;
     padding: 8px;
-    border: 1px solid #ddd;
+    border: 1px solid #2a2a2a;
     border-radius: 4px;
+    background-color: #afafaf;
+    color: #000000;
 }
 
 .textArea {
     width: 97%;
     padding: 8px;
-    border: 1px solid #ddd;
+    border: 1px solid #2a2a2a;
     border-radius: 4px;
     resize: vertical;
+    background-color: #afafaf;
+    color: #000000;
 }
 
 .submitButton {
     width: 20%;
     padding: 10px;
-    background-color: #007bff;
-    color: white;
+    background-color: #afafaf;
+    color: #000000;
     border: none;
     border-radius: 4px;
     cursor: pointer;

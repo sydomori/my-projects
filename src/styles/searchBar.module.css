@@ -1,7 +1,9 @@
 .searchInput {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ccc;
+    border: none;
     border-radius: 0.25rem;
     margin-bottom: 10px;
+    background-color: #afafaf;
+    color: #ffffff;
 }

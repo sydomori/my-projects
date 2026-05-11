@@ -14,7 +14,7 @@ function AddProjectForm({onAddProject}){
     }
     return (
         <section className={styles.formSection}>
-            <h2>Add New Project</h2>
+            <h2 style={{ color: '#FFFFFF' }}>Add New Project</h2>
 
             <form onSubmit={handleSubmit}>
                 <div className={styles.formGroup}>
