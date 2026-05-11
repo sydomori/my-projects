@@ -21,7 +21,7 @@ function App() {
     <>
       <Header />
       <AddProjectForm onAddProject={addProject} />
-      <ProjectList projects={projects} />
+      <ProjectList projects={projects} searchQuery={searchQuery} onSearch={setSearchQuery} />
     </>
   )
 }

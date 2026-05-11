@@ -2,6 +2,7 @@ import React from 'react'
 import styles from '../styles/searchBar.module.css'
 
 function SearchBar({searchQuery, setSearchQuery}) {
+  
   return (
     <>
       <input type="text" 
