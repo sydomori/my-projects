@@ -1,7 +1,9 @@
 .projectCard {
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
     padding: 10px;
     border: 1px solid #2a2a2a;
     border-radius: 0.5rem;
@@ -23,8 +25,21 @@
 .projectInfo {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    text-align: left;
     align-items: flex-start;
     gap: 5px;
     color: #000000;
+}
+
+.projectInfo h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.projectInfo p {
+    font-size: 0.9rem;
+    margin: 0;
 }
 
